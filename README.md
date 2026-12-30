@@ -30,7 +30,7 @@ Tasarım ve kullanıcı deneyimi prensiplerini uyguladım.
 Uygulama geliştirmenin yanı sıra bir sistemi uçtan uca kurma deneyimi kazandım.  
 
 
-<img width="1920" height="1080" alt="Adsız tasarım (4)" src="https://github.com/user-attachments/assets/cc3839b9-c621-4bf2-9a1a-21e2d5c849b2" />
+<img width="1920" height="1080" alt="Adsız tasarım (4)" src="images/kolaj.png" />
 
 
 
@@ -56,6 +56,6 @@ Uygulama geliştirmenin yanı sıra bir sistemi uçtan uca kurma deneyimi kazand
 
 ![11](https://github.com/user-attachments/assets/96fe8b7b-8cc9-4c0c-a41e-5232accb06b3)
 
-![12](https://github.com/user-attachments/assets/6a2e19bc-41d4-4b74-bef3-fece47fffcf3)
+![12](images/profil.png)
 
 ![13](https://github.com/user-attachments/assets/f324f425-073d-48fd-a232-3e35093dd544)
